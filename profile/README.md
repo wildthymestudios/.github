@@ -1,3 +1,4 @@
+![Wild Thyme Studios](./banner.png)
 # Wild Thyme Studios
 
 **Technology · Creativity · Strategy**
